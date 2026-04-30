@@ -82,7 +82,7 @@ export default function MyOrdersPage() {
                         const service = order.service_id;
 
                         const image = service?.images?.[0]
-                            ? `http://localhost:3000/uploads/services/${service.images[0]}`
+                            ? `https://smartservicebackend-production.up.railway.app/uploads/services/${service.images[0]}`
                             : "/default-service.png";
 
                         const amount = (service?.price || 0) * (order.quantity || 1);
