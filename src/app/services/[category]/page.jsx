@@ -25,7 +25,7 @@ export default function CategoryPage() {
 
     const fetchData = async () => {
       const data = await getServicesByCategory(category);
-      setServices(data);
+      setServices(data || []);
     };
 
     fetchData();

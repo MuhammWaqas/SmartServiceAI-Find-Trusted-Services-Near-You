@@ -81,10 +81,10 @@ export default function RootLayout({
         <Script src="/lib/waypoints/waypoints.min.js" strategy="afterInteractive" />
         <Script src="/lib/counterup/counterup.min.js" strategy="afterInteractive" />
         <Script src="/lib/owlcarousel/owl.carousel.min.js" strategy="afterInteractive" />
-        <Script src="/lib/isotope/isotope.pkgd.min.js" strategy="afterInteractive" />
-        <Script src="/lib/lightbox/js/lightbox.min.js" strategy="afterInteractive" />
+        <Script src="/lib/isotope/isotope.pkgd.min.js" strategy="lazyOnload" />
+        <Script src="/lib/lightbox/js/lightbox.min.js" strategy="lazyOnload" />
 
-        <Script src="/js/main.js" strategy="afterInteractive" />
+        <Script src="/js/main.js" strategy="lazyOnload" />
 
       </body>
     </html>

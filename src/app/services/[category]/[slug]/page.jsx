@@ -13,7 +13,7 @@ export default function ServiceDetail() {
 
     const fetchData = async () => {
       const data = await getServiceBySlug(category, slug);
-      setService(data);
+     setServices(data || []);
     };
 
     fetchData();

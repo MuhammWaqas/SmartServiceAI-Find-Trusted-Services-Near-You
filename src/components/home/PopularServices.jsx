@@ -12,7 +12,7 @@ export default function PopularServices() {
             try {
                 const data = await getServices();
                 console.log("SERVICE:", data);
-                setServices(data); // already approved from backend
+               setServices(data || []); // already approved from backend
             } catch (err) {
                 console.error("Error fetching services:", err);
             }
