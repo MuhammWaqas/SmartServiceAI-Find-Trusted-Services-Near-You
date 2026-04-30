@@ -1,0 +1,141 @@
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}
+
+.btn-orange {
+    border: none;
+    background-color: #ff6b00 !important;
+}
+
+
+.login-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #bfdbfe, #c084fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding-bottom: 120px;
+}
+
+.logo {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.login-card {
+    background: #0f172a;
+    color: #a5b4fc;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    margin-top: 6%;
+    max-width: 400px;
+}
+
+.input-box {
+    background: #333A5c;
+    padding: 12px 20px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+}
+
+.login-btn {
+    background: linear-gradient(to right, #818cf8, #312e81);
+    border: none;
+    border-radius: 50px;
+    padding: 12px;
+    width: 100%;
+    color: white;
+}
+
+.social-btn {
+    background: #333A5c;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.divider {
+    height: 2px;
+    background: linear-gradient(to right, #0f172a, #6366f1, #0f172a);
+}
+
+.footer-text {
+    position: absolute;
+    bottom: 20px;
+    right: 40px;
+    font-weight: 600;
+}
+
+.btn-list {
+  background-color: #ff6a00; /* apni primary color */
+  color: white;
+  border-radius: 50px; /* fully rounded */
+  border: 2px solid #ff6a00;
+  transition: all 0.3s ease;
+}
+
+.btn-list:hover {
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+}

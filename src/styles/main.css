@@ -1,0 +1,18 @@
+.btn-orange {
+    border: none;
+    background-color: #ff6b00 !important;
+}
+
+.btn-list {
+  background-color: #ff6a00; /* apni primary color */
+  color: white;
+  border-radius: 50px; /* fully rounded */
+  border: 2px solid #ff6a00;
+  transition: all 0.3s ease;
+}
+
+.btn-list:hover {
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+}
