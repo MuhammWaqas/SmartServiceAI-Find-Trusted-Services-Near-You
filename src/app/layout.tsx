@@ -17,7 +17,12 @@ import "@/styles/globals.css";
 //   description: "AI Based Smart Service Marketplace",
 // };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+
 
   const pathname = usePathname();
 
